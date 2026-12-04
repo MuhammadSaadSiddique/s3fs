@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.S3FS" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

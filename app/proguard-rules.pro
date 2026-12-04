@@ -1,0 +1,5 @@
+-keep class com.s3fs.android.data.local.** { *; }
+-keep class com.s3fs.android.s3.** { *; }
+-keep class com.s3fs.android.crypto.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-dontwarn org.bouncycastle.**

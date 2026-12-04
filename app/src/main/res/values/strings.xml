@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">S3FS</string>
+    <string name="transfer_channel_name">S3FS Transfers</string>
+    <string name="transfer_channel_desc">Live upload and download progress, speeds, and connection recovery alerts</string>
+</resources>
